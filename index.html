@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vikars | CNG &amp; LPG Otogaz Sistemleri, HOSAB Bursa</title>
+<meta name="description" content="Vikars: sıralı LPG ve CNG sistemleri, direkt enjeksiyonlu motorlar için CGI-Piezo kiti, dizel çift yakıt dönüşümü ve otogaz yedek parçaları. Hasanağa OSB, Bursa.">
+<meta name="theme-color" content="#0d1b24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1b24'/%3E%3Cpath d='M16 6c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z' fill='%23f3a712'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;900&family=Overpass+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d1b24; --night2:#132733; --night3:#1b3442; --paper:#f4f2ee; --card:#fff; --ink:#0d1b24; --muted:#56646d; --line:rgb(13 27 36 / .13);
+  --dline:rgb(255 255 255 / .12); --dmuted:#9fb0ba;
+  --lpg:#f3a712; --cng:#3cc3d2; --dsl:#c8d3d9; --flow:var(--lpg);
+  --sans:"Gabarito",system-ui,sans-serif; --mono:"Overpass Mono",ui-monospace,monospace;
+  --pad:clamp(16px,4vw,56px); --max:1220px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--lpg);outline-offset:3px;border-radius:4px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgb(13 27 36 / .92);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid var(--dline)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:22px;letter-spacing:.04em}
+.brand svg{width:28px;height:28px}
+.brand small{font:600 10px var(--mono);letter-spacing:.14em;color:var(--dmuted);display:block;line-height:1}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--dmuted);transition:color .2s}
+nav a:hover{color:#fff}
+.right{display:flex;gap:10px;align-items:center}
+.lang{background:none;border:1px solid var(--dline);color:#fff;height:36px;padding:0 12px;border-radius:8px;cursor:pointer;font:600 12px var(--mono)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:10px;background:var(--lpg);color:var(--night);text-decoration:none;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--lpg)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px currentColor,0 10px 24px -14px currentColor}
+.bar .btn{height:40px;padding:0 16px;font-size:14px}
+@media (max-width:900px){nav{display:none}}
+@media (max-width:420px){.bar .btn{display:none}}
+
+/* hero */
+.hero{background:var(--night);color:#fff;padding:clamp(36px,6vw,80px) 0 clamp(48px,6vw,88px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 80% 30%,rgb(243 167 18 / .12),transparent 70%),radial-gradient(50% 40% at 10% 90%,rgb(60 195 210 / .10),transparent 70%);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center;position:relative}
+.eyebrow{color:var(--dmuted);display:flex;gap:10px;align-items:center;margin-bottom:20px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--flow);box-shadow:0 0 12px var(--flow);transition:background .4s}
+h1{font-size:clamp(44px,7.4vw,96px);line-height:.92;letter-spacing:-.035em;font-weight:900}
+h1 em{font-style:normal;color:var(--flow);transition:color .4s}
+.lead{color:var(--dmuted);font-size:clamp(17px,1.5vw,20px);max-width:30em;margin:24px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rig{background:var(--night2);border:1px solid var(--dline);border-radius:16px;padding:14px}
+.modes{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.mode{flex:none;background:transparent;border:1px solid var(--dline);color:var(--dmuted);border-radius:999px;height:36px;padding:0 14px;font:500 14px var(--sans);cursor:pointer;transition:all .25s}
+.mode:hover{color:#fff}
+.mode[aria-pressed="true"]{background:var(--flow);border-color:var(--flow);color:var(--night);font-weight:700}
+.schem{margin:10px 0 8px;border-radius:10px;background:var(--night);border:1px solid var(--dline)}
+.schem text{font-family:var(--mono);font-size:11px;fill:var(--dmuted);letter-spacing:.04em}
+.schem .lbl{fill:#fff;font-size:12px;font-weight:600}
+.schem .part{fill:var(--night3);stroke:#4d6878;stroke-width:1.5;transition:stroke .3s}
+.schem .part.hot{stroke:var(--flow)}
+.schem .pipe{fill:none;stroke:#30495a;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.schem .pipe.live{stroke:color-mix(in srgb,var(--flow) 35%,#30495a)}
+.schem .dot{fill:var(--flow)}
+.schem .cyl{fill:#0a151c;stroke:#4d6878;stroke-width:1.5}
+.schem .burn{fill:var(--flow);opacity:0}
+.schem .dsl{fill:var(--dsl);opacity:0}
+.schem .wire{fill:none;stroke:#4d6878;stroke-width:1.5;stroke-dasharray:4 4}
+.readout{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center}
+.readout h3{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.readout p{grid-column:1/-1;color:var(--dmuted);font-size:14.5px;line-height:1.5;min-height:3em}
+.mix{grid-column:1/-1;height:12px;border-radius:999px;background:var(--night3);display:flex;overflow:hidden}
+.mix b{background:var(--flow);transition:width .6s cubic-bezier(.2,.7,.1,1),background .4s}
+.mix s{background:var(--dsl);flex:1;text-decoration:none;opacity:.75}
+.mixlbl{grid-column:1/-1;display:flex;justify-content:space-between;color:var(--dmuted)}
+.mixlbl strong{color:#fff}
+.hgrid>*{min-width:0}
+@media (max-width:960px){.hgrid{grid-template-columns:1fr}}
+
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.head{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(16px,4vw,64px);margin-bottom:clamp(32px,5vw,56px);align-items:end}
+.kick{color:var(--muted);margin-bottom:12px;display:block}
+h2{font-size:clamp(34px,5vw,62px);line-height:.98;letter-spacing:-.03em;font-weight:900}
+.head p{color:var(--muted);max-width:36em}
+@media (max-width:860px){.head{grid-template-columns:1fr}}
+
+/* systems */
+.sys{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgb(13 27 36 / .35)}
+.card .tag{display:inline-flex;align-self:flex-start;padding:3px 9px;border-radius:999px;background:rgb(243 167 18 / .16);color:#8a5a00}
+.card .tag.c{background:rgb(60 195 210 / .16);color:#0c6f7a}
+.card .tag.d{background:rgb(13 27 36 / .08);color:var(--ink)}
+.card h3{font-size:22px;letter-spacing:-.015em;line-height:1.15}
+.card p{color:var(--muted);font-size:15.5px}
+@media (max-width:960px){.sys{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.sys{grid-template-columns:1fr}}
+.parts{margin-top:40px;background:var(--night);color:#fff;border-radius:16px;padding:clamp(20px,3vw,32px)}
+.parts h3{font-size:20px;margin-bottom:6px}
+.parts > p{color:var(--dmuted);font-size:15px;margin-bottom:18px}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.plist div{display:flex;gap:10px;align-items:baseline;border:1px solid var(--dline);border-radius:10px;padding:10px 12px;font-size:15px}
+.plist code{font:600 13px var(--mono);color:var(--lpg);min-width:3.6em}
+
+/* tech */
+#teknoloji{background:var(--card);border-block:1px solid var(--line)}
+.tech{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px)}
+.tech article{border-top:3px solid var(--ink);padding-top:20px}
+.tech .num{font:900 clamp(40px,5vw,60px)/1 var(--sans);letter-spacing:-.03em;margin-bottom:10px}
+.tech .num small{font-size:.45em;color:var(--muted);font-weight:500}
+.tech h3{font-size:21px;margin-bottom:8px}
+.tech p{color:var(--muted);font-size:15.5px}
+.soft{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.soft span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:600 12px var(--mono)}
+.soft b{margin-right:6px;font-weight:600;color:var(--muted)}
+@media (max-width:860px){.tech{grid-template-columns:1fr}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.step{padding:22px 18px 22px 0;border-top:1px solid var(--line);position:relative}
+.step::before{content:"";position:absolute;top:-1px;left:0;height:3px;width:0;background:var(--lpg);transition:width .9s cubic-bezier(.2,.7,.1,1)}
+.step.on::before{width:100%}
+.step .mono{color:var(--muted);display:block;margin-bottom:28px}
+.step h3{font-size:20px;margin-bottom:6px;letter-spacing:-.01em}
+.step p{color:var(--muted);font-size:15px}
+@media (max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.steps{grid-template-columns:1fr}.step .mono{margin-bottom:10px}}
+
+/* why */
+#neden{background:var(--night);color:#fff}
+#neden .head p,#neden .kick{color:var(--dmuted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--dline);border-radius:16px;overflow:hidden}
+.stat{padding:clamp(20px,3vw,32px);border-left:1px solid var(--dline)}
+.stat:first-child{border-left:0}
+.stat strong{display:block;font:900 clamp(40px,5vw,64px)/1 var(--sans);letter-spacing:-.03em;color:var(--lpg)}
+.stat span{color:var(--dmuted);font-size:15px;display:block;margin-top:10px}
+@media (max-width:860px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--dline)}}
+.bayi{margin-top:16px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;background:var(--night2);border:1px solid var(--dline);border-radius:16px;padding:clamp(20px,3vw,32px)}
+.bayi h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;line-height:1.1}
+.bayi p{color:var(--dmuted);max-width:38em;margin-top:6px;font-size:15.5px}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,64px)}
+.info{display:flex;flex-direction:column;gap:14px}
+.info a,.info div{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:border-color .2s}
+.info a:hover{border-color:var(--ink)}
+.info .mono{color:var(--muted);display:block;margin-bottom:4px}
+.info strong{font-size:19px;font-weight:700;word-break:break-word}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+form .btn{grid-column:1/-1;justify-content:center}
+form small{grid-column:1/-1;color:var(--muted);font-size:13px}
+@media (max-width:860px){.cgrid{grid-template-columns:1fr}}
+@media (max-width:520px){form{grid-template-columns:1fr}}
+
+footer{background:var(--night);color:var(--dmuted);padding:36px 0 80px;font-size:14px}
+.fbar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer strong{color:#fff}
+.badge{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--lpg);color:var(--night);font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;border-radius:8px;box-shadow:0 6px 18px -6px rgb(0 0 0 / .4)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Vikars ana sayfa">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#132733"/><path d="M16 6c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z" fill="#f3a712"/><path d="M16 15c2 3 3 4 3 6a3 3 0 0 1-6 0c0-2 1-3 3-6z" fill="#3cc3d2"/></svg>
+      <span>VİKARS<small>CNG &amp; LPG SİSTEMLERİ</small></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <a href="#sistemler">Sistemler</a><a href="#teknoloji">Teknoloji</a><a href="#surec">Montaj</a><a href="#neden">Neden Vikars</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="right">
+      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn" href="#iletisim" data-en="Contact">Teklif iste</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <p class="eyebrow mono"><i></i><span data-en="Hasanağa OSB · Bursa · Alternative fuel systems">Hasanağa OSB · Bursa · Alternatif yakıt sistemleri</span></p>
+      <h1 data-en="Every engine, <em>its own gas</em>.">Her motora <em>kendi gazı</em>.</h1>
+      <p class="lead" data-en="Sequential LPG and CNG kits, a dedicated system for direct-injection engines and dual-fuel conversion for diesel trucks, designed and produced in Bursa, sold through a nationwide dealer network and abroad.">Sıralı LPG ve CNG kitleri, direkt enjeksiyonlu motorlara özel sistem ve dizel araçlar için çift yakıt dönüşümü. Bursa'da geliştirilip üretilir, yurt içi bayi ağı ve yurt dışı distribütörlerle sahaya ulaşır.</p>
+      <div class="cta">
+        <a class="btn" href="#iletisim" data-en="Request a quote">Teklif iste</a>
+        <a class="btn ghost" href="#neden" data-en="Become a dealer">Bayimiz olun</a>
+      </div>
+    </div>
+
+    <div class="rig" aria-label="Etkileşimli otogaz sistem şeması">
+      <div class="modes" role="group" aria-label="Araç ve motor tipi">
+        <button class="mode" type="button" data-m="lpg" aria-pressed="true">Benzinli · LPG</button>
+        <button class="mode" type="button" data-m="cng" aria-pressed="false">Benzinli · CNG</button>
+        <button class="mode" type="button" data-m="di" aria-pressed="false">Direkt enjeksiyon</button>
+        <button class="mode" type="button" data-m="truck" aria-pressed="false">Kamyon · otobüs</button>
+        <button class="mode" type="button" data-m="fixed" aria-pressed="false">Jeneratör · iş makinesi</button>
+      </div>
+      <svg class="schem" viewBox="0 0 600 380" role="img" aria-labelledby="schT">
+        <title id="schT">Gazın depodan valf, regülatör ve filtreden geçip motora ulaştığı yol</title>
+        <!-- pipes -->
+        <path class="pipe" d="M560 330 H420"/>
+        <path id="gas" class="pipe live" d="M300 296 V258 H200 V168 H330 Q360 168 360 138 V58 H540"/>
+        <path class="wire" d="M150 74 H340"/>
+        <path class="wire" d="M95 108 V160"/>
+        <g id="dots"></g>
+        <!-- engine -->
+        <rect class="part" id="pRail" x="340" y="44" width="220" height="26" rx="6"/>
+        <text class="lbl" id="railT" x="350" y="35">Gaz enjektör rayı</text>
+        <g id="cyls"></g>
+        <text x="350" y="190">MOTOR</text>
+        <!-- ECU -->
+        <rect class="part" id="pEcu" x="40" y="40" width="110" height="68" rx="8"/>
+        <text class="lbl" x="54" y="66">ECU</text>
+        <text id="ecuT" x="54" y="88">Gaz beyni</text>
+        <rect class="part" x="60" y="160" width="70" height="30" rx="6"/>
+        <text x="70" y="180">OBD</text>
+        <!-- regulator + filter -->
+        <circle class="part" id="pReg" cx="200" cy="214" r="34"/>
+        <text class="lbl" x="178" y="218">901</text>
+        <text x="94" y="262">Regülatör</text>
+        <rect class="part" id="pFil" x="250" y="154" width="54" height="28" rx="14"/>
+        <text x="236" y="146">Hijyen filtre</text>
+        <!-- tank -->
+        <rect class="part" id="pTank" x="40" y="296" width="380" height="62" rx="31"/>
+        <text class="lbl" id="tankT" x="70" y="332">LPG tankı</text>
+        <rect class="part" id="pValve" x="280" y="282" width="40" height="22" rx="4"/>
+        <text x="330" y="290">902 valf</text>
+        <rect class="part" x="540" y="316" width="36" height="28" rx="6"/>
+        <text x="480" y="368">904 dolum ucu</text>
+      </svg>
+      <div class="readout" aria-live="polite">
+        <h3 id="mTitle">Sıralı gaz enjeksiyonu</h3>
+        <span class="mono" id="mCode" style="color:var(--dmuted)">LPG</span>
+        <p id="mText"></p>
+        <div class="mix" aria-hidden="true"><b id="mixG" style="width:100%"></b><s></s></div>
+        <div class="mixlbl mono"><span>Gaz <strong id="mixA">tam</strong></span><span id="mixB">Benzin: yedek</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sistemler">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kick mono">01 · Ürün grupları</span><h2>Karbüratörden piezo enjektöre.</h2></div>
+      <p>Eski karbüratörlü araçtan yeni nesil direkt enjeksiyonlu motora, binek araçtan kamyona kadar her motor tipi için ayrı bir kit. Montajcı için bağlantı şemaları, araç ve aksam listeleri ile kalibrasyon programları hazırdır.</p>
+    </div>
+    <div class="sys">
+      <article class="card rv"><span class="tag mono">LPG</span><h3>Sıralı Gaz Enjeksiyonu Sistemleri</h3><p>Benzinli enjeksiyonlu motorlar için silindir başına sıralı gaz püskürtme; elektronik kontrol ünitesi ve programıyla birlikte.</p></article>
+      <article class="card rv"><span class="tag mono">LPG</span><h3>Karbüratörlü LPG Sistemleri</h3><p>Karbüratörlü araçlar için regülatör, valf ve düğme setleriyle sade ve dayanıklı dönüşüm.</p></article>
+      <article class="card rv"><span class="tag c mono">CNG</span><h3>CNG Sıralı ve Karbüratörlü Sistemler</h3><p>Sıkıştırılmış doğalgaz ile çalışma için sıralı ve karbüratörlü CNG kitleri ve yedek parçaları.</p></article>
+      <article class="card rv"><span class="tag mono">LPG · DI</span><h3>CGI-Piezo Crystal</h3><p>Piezo enjektörlü, direkt enjeksiyonlu benzinli motorlar için geliştirilmiş LPG sistemi. Aracın beynine müdahale etmeden çalışır.</p></article>
+      <article class="card rv"><span class="tag d mono">Dizel</span><h3>Dizel LPG · Dizel CNG</h3><p>Kamyon, otobüs, traktör, iş makinesi ve jeneratörler için çift yakıt dönüşümü; gaz kesilirse motor tamamen dizelle çalışmaya devam eder.</p></article>
+      <article class="card rv"><span class="tag c mono">OBD</span><h3>Smart OBD</h3><p>Gaz beyni, OBD üzerinden benzin beyniyle konuşur; kalibrasyonu anlık düzeltir, karışım kaynaklı arıza lambasının önüne geçer.</p></article>
+    </div>
+    <div class="parts rv">
+      <h3>Yedek parça ve aksam</h3>
+      <p>LPG ve CNG için ayrı yedek parça grupları. Katalogdaki bazı kodlar:</p>
+      <div class="plist">
+        <div><code>901</code>Regülatör · Gold</div>
+        <div><code>902</code>Gaz valfi · A · Silver</div>
+        <div><code>903</code>Benzin valfi M · Z</div>
+        <div><code>904</code>Dolum ucu · A · S</div>
+        <div><code>907</code>Havalandırma kapağı</div>
+        <div><code>908K</code>Montaj seti</div>
+        <div><code>909E</code>Karbüratörlü düğme</div>
+        <div><code>910</code>Yakıt gösterge sensörü</div>
+        <div><code>915</code>Şamandıra · G · S</div>
+        <div><code>HF</code>Hijyen filtre</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teknoloji">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kick mono">02 · Ar-Ge</span><h2>Kendi beyni, kendi yazılımı.</h2></div>
+      <p>Kontrol üniteleri ve kalibrasyon programları Vikars Ar-Ge ekibinden çıkar. Zor motorlar için yapılan ölçüm ve test çalışmaları ürüne dönüşür.</p>
+    </div>
+    <div class="tech">
+      <article class="rv"><div class="num">%40–70</div><h3>Dizelde gaz oranı</h3><p>Kamyon ve otobüs gibi ticari araçlarda en az %40–60 gaz karışımı; az vites değiştiren traktör, vinç ve jeneratörlerde %70'e kadar. Doğalgaz turbodan önce emiş havasına katılır, dizel pilot ateşleme yapar.</p></article>
+      <article class="rv"><div class="num">µs</div><h3>Piezo enjektörlere uyum</h3><p>Piezo enjektörler milisaniye değil mikrosaniye mertebesinde açılır. İki yıllık araştırmanın sonucu olan CGI-Piezo kiti, enjektörleri korumak için gazda geçen sürenin ortalama %3'ünde benzin kullanır.</p></article>
+      <article class="rv"><div class="num">OBD</div><h3>Akıllı kalibrasyon</h3><p>Smart OBD ile gaz sistemi, aracın kendi değerlerini okuyarak karışımı sürekli optimumda tutar. Direkt enjeksiyon LPG kiti KOSGEB desteğiyle geliştirilmiş bir projedir.</p></article>
+    </div>
+    <div class="soft rv"><b class="mono">Programlar</b><span>Anatolia V5</span><span>Anatolia PRO V3</span><span>Europe 8</span><span>DualJET</span><span>OBDPro V3</span><span>SC24 Easy</span><span>SC48 Gold</span><span>Enjektör Test V1.2</span></div>
+  </div>
+</section>
+
+<section id="surec">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kick mono">03 · Montajcı için</span><h2>Araçtan yola beş adım.</h2></div>
+      <p>Bayi ve montaj atölyeleri için kurgulanmış akış: doğru kit seçiminden kalibrasyona ve satış sonrası parçaya kadar.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="mono">01</span><h3>Araç tespiti</h3><p>Araç ve aksam listesinden motor tipine uygun kit belirlenir.</p></div>
+      <div class="step"><span class="mono">02</span><h3>Bağlantı şeması</h3><p>Modele özel şema ile tank, valf, regülatör ve enjektör yerleşimi planlanır.</p></div>
+      <div class="step"><span class="mono">03</span><h3>Montaj</h3><p>Montaj seti ve orijinal parçalarla kurulum yapılır.</p></div>
+      <div class="step"><span class="mono">04</span><h3>Kalibrasyon</h3><p>Vikars programı ile beyin ayarlanır, enjektörler test edilir.</p></div>
+      <div class="step"><span class="mono">05</span><h3>Servis &amp; parça</h3><p>Bayi ağı ve yedek parça stoku ile araç yolda kalmaz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neden">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kick mono">04 · Neden Vikars</span><h2>Üretimden servise tek marka.</h2></div>
+      <p>Bursa'daki üretim, kendi kontrol yazılımı, geniş parça stoku ve yurt içi ile yurt dışına yayılan bayi ağı aynı çatı altında.</p>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><strong>2 yıl</strong><span>Tüm ürünlerde garanti</span></div>
+      <div class="stat"><strong>250+</strong><span>Satış ve servis noktası</span></div>
+      <div class="stat"><strong>%85</strong><span>Üretimin ihraç edilen payı</span></div>
+      <div class="stat"><strong>1 mn</strong><span>Adet yedek parça stoku, 100 çeşit</span></div>
+    </div>
+    <div class="bayi rv">
+      <div><h3>Bayimiz ya da distribütörümüz olun.</h3><p>Montaj atölyeniz varsa ya da yurt dışında otogaz pazarındaysanız, bayilik ve distribütörlük koşulları için bize yazın.</p></div>
+      <a class="btn" href="#iletisim" data-pick="Bayilik başvurusu">Başvuru yap</a>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kick mono">05 · İletişim</span><h2 data-en="Let's talk.">Konuşalım.</h2></div>
+      <p data-en="Products, prices, dealership or technical support: call us or send a message, we will get back to you.">Ürün, fiyat, bayilik ya da teknik destek: arayın veya yazın, size dönelim. Yurt dışı servis noktaları için de telefonla bilgi alabilirsiniz.</p>
+    </div>
+    <div class="cgrid">
+      <div class="info">
+        <a href="tel:+902243421212"><span class="mono" data-en="Phone">Telefon</span><strong>0224 342 12 12</strong></a>
+        <a href="mailto:info@vikars.com.tr"><span class="mono" data-en="E-mail">E-posta</span><strong>info@vikars.com.tr</strong></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Vikars+Hasana%C4%9Fa+OSB+7.+Cadde+No+9+Nil%C3%BCfer+Bursa" target="_blank" rel="noopener"><span class="mono" data-en="Address · open in Maps">Adres · haritada aç</span><strong>Hasanağa OSB Mah. 7. Cadde No: 9, Nilüfer / Bursa</strong></a>
+      </div>
+      <form id="f" novalidate>
+        <label>Ad soyad<input name="ad" autocomplete="name" required></label>
+        <label>Firma<input name="firma" autocomplete="organization"></label>
+        <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+        <label>Konu<select name="konu" id="konu">
+          <option>Ürün ve fiyat bilgisi</option><option>Bayilik başvurusu</option><option>Yurt dışı distribütörlük</option><option>Teknik destek / kalibrasyon</option><option>Yedek parça</option>
+        </select></label>
+        <label class="full">Araç / motor tipi<input name="arac" id="arac" placeholder="Örn. 2018 benzinli, direkt enjeksiyon"></label>
+        <label class="full">Mesaj<textarea name="mesaj"></textarea></label>
+        <button class="btn" type="submit" data-en="Prepare e-mail">E-postayı hazırla</button>
+        <small data-en="Opens your e-mail app with the message filled in; nothing is sent automatically.">Gönder'e bastığınızda e-posta uygulamanız dolu bir taslakla açılır; hiçbir şey otomatik gönderilmez.</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fbar">
+    <span><strong>Vikars</strong> Fren Sistemleri Debriyaj Merkezleri Yedek Parça San. ve Tic. Ltd. Şti. · HOSAB, Bursa</span>
+    <span>© 2026 · CNG &amp; LPG Sistemleri</span>
+  </div>
+</footer>
+<div class="badge" aria-hidden="true">Tasarım önerisi</div>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  var M = {
+    lpg:{c:'#f3a712',t:'Sıralı gaz enjeksiyonu',code:'LPG',tank:'LPG tankı',rail:'Gaz enjektör rayı',ecu:'Gaz beyni',g:100,a:'tam',b:'Benzin: yedek',
+      x:'Gaz, tanktaki 902 valften çıkar, 901 regülatörde buharlaşıp basıncı düşer, hijyen filtreden geçer ve her silindire sırayla püskürtülür.'},
+    cng:{c:'#3cc3d2',t:'CNG sıralı sistem',code:'CNG',tank:'CNG silindiri',rail:'Gaz enjektör rayı',ecu:'Gaz beyni',g:100,a:'tam',b:'Benzin: yedek',
+      x:'Yüksek basınçlı doğalgaz regülatörde çalışma basıncına indirilir; sıralı enjektörlerle silindirlere verilir.'},
+    di:{c:'#f3a712',t:'CGI-Piezo Crystal',code:'LPG · DI',tank:'LPG tankı',rail:'Gaz + piezo enjektör',ecu:'DI gaz beyni',g:97,a:'≈ %97',b:'Benzin ≈ %3',
+      x:'Direkt enjeksiyonlu motorda piezo benzin enjektörlerini korumak için, gazda geçen sürenin ortalama %3\'ünde ve rölantide benzin kullanılır.'},
+    truck:{c:'#3cc3d2',t:'Dizel çift yakıt',code:'DİZEL + CNG/LPG',tank:'Gaz deposu',rail:'Hava emiş · turbo öncesi',ecu:'Dizel + gaz',g:50,a:'%40–60',b:'Motorin: pilot',
+      x:'Gaz, turbodan önce emiş havasına katılır; azaltılmış miktardaki motorin ateşlemeyi başlatır. Gaz biterse motor %100 dizelle devam eder.'},
+    fixed:{c:'#3cc3d2',t:'Sabit yük, yüksek oran',code:'DİZEL + CNG/LPG',tank:'Gaz deposu',rail:'Hava emiş · turbo öncesi',ecu:'Dizel + gaz',g:70,a:'%70\'e kadar',b:'Motorin: pilot',
+      x:'Traktör, vinç, iş makinesi ve jeneratör gibi az vites değiştiren makinelerde gaz oranı %70\'lere kadar çıkabilir.'}
+  };
+  var $ = function(id){return document.getElementById(id)};
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+
+  // cylinders
+  var cg=$('cyls'), burns=[], dsls=[];
+  for(var i=0;i<4;i++){
+    var x=352+i*52;
+    el('rect',{x:x+12,y:70,width:16,height:14,class:'part'},cg);
+    el('rect',{x:x,y:84,width:40,height:84,rx:4,class:'cyl'},cg);
+    burns.push(el('rect',{x:x+3,y:87,width:34,height:50,rx:3,class:'burn'},cg));
+    dsls.push(el('circle',{cx:x+20,cy:96,r:5,class:'dsl'},cg));
+    el('rect',{x:x+6,y:140,width:28,height:22,rx:2,fill:'#4d6878'},cg);
+  }
+  // particles
+  var path=$('gas'), L=path.getTotalLength(), dots=[], N=16;
+  for(var j=0;j<N;j++) dots.push(el('circle',{r:3.2,class:'dot'},$('dots')));
+  function place(off){for(var k=0;k<N;k++){var p=path.getPointAtLength(((k/N)+off)%1*L);dots[k].setAttribute('cx',p.x);dots[k].setAttribute('cy',p.y);}}
+  place(0);
+
+  var cur='lpg', diesel=false;
+  function setMode(m){
+    cur=m; var d=M[m]; diesel=(m==='truck'||m==='fixed');
+    root.style.setProperty('--flow',d.c);
+    $('mTitle').textContent=d.t; $('mCode').textContent=d.code; $('mText').textContent=d.x;
+    $('tankT').textContent=d.tank; $('railT').textContent=d.rail; $('ecuT').textContent=d.ecu;
+    $('mixG').style.width=d.g+'%'; $('mixA').textContent=d.a; $('mixB').textContent=d.b;
+    document.querySelectorAll('.mode').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m)});
+    dsls.forEach(function(c){c.style.opacity=diesel?'.9':'0'});
+    ['pReg','pFil','pValve','pRail','pEcu','pTank'].forEach(function(id,k){
+      var e=$(id); e.classList.remove('hot'); if(!reduce) setTimeout(function(){e.classList.add('hot')},k*90); else e.classList.add('hot');
+    });
+    if(reduce) burns.forEach(function(b){b.style.opacity='.35'});
+  }
+  document.querySelectorAll('.mode').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.m)})});
+  setMode('lpg');
+
+  // animation loop, sequential firing 1-3-4-2
+  var order=[0,2,3,1], visible=true, t0=performance.now();
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){visible=es[0].isIntersecting}).observe($('gas').ownerSVGElement);}
+  function tick(now){
+    if(visible && !document.hidden){
+      var t=(now-t0)/1000;
+      place((t*0.12)%1);
+      var phase=(t*3)%4, idx=order[Math.floor(phase)], f=phase%1;
+      burns.forEach(function(b,k){b.style.opacity=k===idx?(f<.5?.15+f*1.3:.8-(f-.5)*1.4).toFixed(2):'0.08'});
+      if(diesel) dsls.forEach(function(c,k){c.style.opacity=k===idx&&f<.3?'1':'.25'});
+    }
+    requestAnimationFrame(tick);
+  }
+  if(!reduce) requestAnimationFrame(tick); else place(0.3);
+
+  // reveal + steps
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in','on');io.unobserve(e.target)}})},{threshold:.15}) : null;
+  document.querySelectorAll('.rv,.step').forEach(function(e,k){
+    if(e.classList.contains('step')) e.style.transitionDelay=(k%5)*0.12+'s';
+    if(io && !reduce) io.observe(e); else e.classList.add('in','on');
+  });
+
+  // bayilik shortcut
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){$('konu').value=a.dataset.pick})});
+
+  // mailto form
+  $('f').addEventListener('submit',function(ev){
+    ev.preventDefault(); var f=ev.target;
+    if(!f.ad.value.trim()){f.ad.focus();f.ad.setAttribute('aria-invalid','true');return;}
+    var subj='Web talebi: '+f.konu.value+(f.firma.value?' – '+f.firma.value:'');
+    var body='Ad soyad: '+f.ad.value+'\nFirma: '+f.firma.value+'\nTelefon: '+f.tel.value+'\nKonu: '+f.konu.value+'\nAraç / motor: '+(f.arac.value||M[cur].t)+'\n\n'+f.mesaj.value;
+    location.href='mailto:info@vikars.com.tr?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  });
+
+  // TR / EN
+  var en=false, btn=$('lang');
+  document.querySelectorAll('[data-en]').forEach(function(e){e.dataset.tr=e.innerHTML});
+  btn.addEventListener('click',function(){
+    en=!en; root.lang=en?'en':'tr'; btn.textContent=en?'TR':'EN';
+    btn.setAttribute('aria-label',en?'Türkçeye geç':'Switch to English');
+    document.querySelectorAll('[data-en]').forEach(function(e){e.innerHTML=en?e.dataset.en:e.dataset.tr});
+  });
+})();
+</script>
+</body>
+</html>
